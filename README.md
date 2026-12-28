@@ -1,6 +1,3 @@
-> [!WARNING]
-> お仕事募集中です
-
 ## 自己紹介
 
 こんにちは、wonda-tea-coffeeです。  
